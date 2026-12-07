@@ -27,8 +27,8 @@ jobs:
      - name: Checkout code
        uses: actions/checkout@v7.0.1
      - name: Setup .Net
-      uses: actions/setup-dotnet@v6
-      with:
+       uses: actions/setup-dotnet@v6
+       with:
         dotnet-version: ${{matrix.dotnet-version}}
      - name: display .net version
        run: dotnet --version
